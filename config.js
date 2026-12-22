@@ -6,12 +6,12 @@
  */
 window.WEDDING_CONFIG = {
   // Browser tab & link preview title
-  pageTitle: "Daniel & Hannah — Wedding Invitation",
+  pageTitle: "Dr Albin & H — Wedding Invitation",
 
   // Couple Names (dummy names — replace with your own)
-  groomName: "Daniel Thomas",
-  brideName: "Hannah Grace",
-  shortNames: "Daniel & Hannah",
+  groomName: "Dr Albin Mathew",
+  brideName: "Dr Aleena Thomas",
+  shortNames: "Albin & Aleena",
 
   // Couple Photo
   // Currently uses a placeholder illustration (`assets/couple.svg`).
